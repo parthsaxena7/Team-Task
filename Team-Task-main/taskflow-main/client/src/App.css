@@ -1,0 +1,4 @@
+/* App-level resets only — layout is handled by Tailwind + components */
+#root {
+  min-height: 100vh;
+}
